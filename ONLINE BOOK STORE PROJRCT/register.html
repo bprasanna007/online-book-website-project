@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(to right, #74ebd5, #9b59b6);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px;
+      min-height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: #2c3e50;
+      font-family: 'Georgia', serif;
+      font-size: 3em;
+      margin-bottom: 25px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 50px 50px;
+      border-radius: 15px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+      width: 100%;
+      max-width: 600px;
+      box-sizing: border-box;
+      animation: slideIn 0.8s ease;
+    }
+
+    @keyframes slideIn {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #333;
+    }
+
+    .input-group {
+      position: relative;
+      margin-bottom: 20px;
+    }
+
+    .input-group i {
+      position: absolute;
+      top: 50%;
+      left: 12px;
+      transform: translateY(-50%);
+      color: #888;
+    }
+
+    .input-group input,
+    .input-group textarea {
+      width: 100%;
+      padding: 12px 12px 12px 40px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      transition: all 0.3s ease;
+    }
+
+    .input-group input:focus,
+    .input-group textarea:focus {
+      border-color: #5c6bc0;
+      outline: none;
+      box-shadow: 0 0 8px rgba(92, 107, 192, 0.3);
+    }
+
+    .hint-text {
+      font-size: 0.85em;
+      color: #555;
+      margin-top: -10px;
+      margin-bottom: 15px;
+    }
+
+    .error-star {
+      color: #e53935;
+    }
+
+    .radio-group {
+      margin-bottom: 20px;
+    }
+
+    .radio-group label {
+      margin-right: 20px;
+      font-weight: 500;
+      color: #333;
+    }
+
+    input[type="submit"],
+    input[type="reset"] {
+      background-color: #4caf50;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.05em;
+      cursor: pointer;
+      margin-right: 15px;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    input[type="reset"] {
+      background-color: #f44336;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #43a047;
+      transform: translateY(-2px);
+    }
+
+    input[type="reset"]:hover {
+      background-color: #e53935;
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 600px) {
+      form {
+        padding: 30px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1><i class="fas fa-user-edit"></i> Register</h1>
+
+  <form action="right.html">
+
+    <label for="firstname">First Name (Minimum 6 characters)<span class="error-star">*</span></label>
+    <div class="input-group">
+      <i class="fas fa-user"></i>
+      <input type="text" id="firstname" name="firstname" minlength="6" required>
+    </div>
+
+    <label for="lastname">Last Name<span class="error-star">*</span></label>
+    <div class="input-group">
+      <i class="fas fa-user-tag"></i>
+      <input type="text" id="lastname" name="lastname" required>
+    </div>
+
+    <label for="email">Email Address<span class="error-star">*</span></label>
+    <div class="input-group">
+      <i class="fas fa-envelope"></i>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div class="hint-text">e.g. <span style="color:#3f51b5;">smith@example.com</span></div>
+
+    <label for="pass">Password (Minimum 6 characters)<span class="error-star">*</span></label>
+    <div class="input-group">
+      <i class="fas fa-lock"></i>
+      <input type="password" id="pass" name="pass" minlength="6" required>
+    </div>
+
+    <label for="addr">Address<span class="error-star">*</span></label>
+    <div class="input-group">
+      <i class="fas fa-map-marker-alt"></i>
+      <textarea id="addr" name="addr" required></textarea>
+    </div>
+
+    <label for="mobileno">Mobile No<span class="error-star">*</span></label>
+    <div class="input-group">
+      <i class="fas fa-phone"></i>
+      <input type="tel" id="mobileno" name="mobileno" pattern="[0-9]{10}" placeholder="e.g. 9876543210" required>
+    </div>
+
+    <div class="radio-group">
+      <strong>Gender:</strong><br>
+      <input type="radio" id="male" name="gender" value="male" required>
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+    </div>
+
+    <input type="submit" value="Submit">
+    <input type="reset" value="Reset">
+
+  </form>
+
+</body>
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EEE Book Order</title>
+  <style>
+    body {
+      background-color: #2C3E50;
+      color: #ecf0f1;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 30px 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      color: #ffb74d;
+      font-size: 2.6em;
+      margin-bottom: 40px;
+      text-shadow: 1px 2px 3px rgba(0,0,0,0.3);
+    }
+
+    form {
+      background-color: #34495e;
+      padding: 35px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+      width: 100%;
+      max-width: 520px;
+      box-sizing: border-box;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 15px 0;
+      vertical-align: top;
+    }
+
+    b {
+      font-size: 1.05em;
+    }
+
+    select,
+    input[type="number"] {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #666;
+      border-radius: 6px;
+      font-size: 1em;
+      background-color: #4a647d;
+      color: #ecf0f1;
+      transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    select:focus,
+    input[type="number"]:focus {
+      border-color: #ffb74d;
+      outline: none;
+      box-shadow: 0 0 6px rgba(255, 183, 77, 0.5);
+    }
+
+    input[type="submit"] {
+      background-color: #ffa726;
+      color: #fff;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1em;
+      cursor: pointer;
+      display: block;
+      margin: 25px auto 0;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #fb8c00;
+      transform: translateY(-2px);
+    }
+
+    pre {
+      font-family: 'Courier New', monospace;
+      font-size: 1.1em;
+      color: #ffffff;
+      margin-top: 40px;
+      background-color: #4a647d;
+      padding: 15px;
+      border-radius: 8px;
+      border-left: 5px solid #ffb74d;
+      text-align: center;
+      max-width: 520px;
+      box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+    }
+
+    @media (max-width: 600px) {
+      form {
+        padding: 25px 20px;
+      }
+      h1 {
+        font-size: 2.2em;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Electrical and Electronics Engineering</h1>
+
+  <form method="post" action="order.html">
+    <table>
+      <tr>
+        <td><b>Text Books</b></td>
+        <td>
+          <select name="book" required>
+            <option value="" selected disabled>Select the book</option>
+            <option value="Circuit Theory">Circuit Theory</option>
+            <option value="Power Systems">Power Systems</option>
+            <option value="Control Systems">Control Systems</option>
+            <option value="Electrical Machines">Electrical Machines</option>
+            <option value="Power Electronics">Power Electronics</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <td><b>Quantity</b></td>
+        <td><input type="number" name="quantity" min="1" required /></td>
+      </tr>
+      <tr>
+        <td></td>
+        <td><input type="submit" value="Place Order" /></td>
+      </tr>
+    </table>
+  </form>
+
+  <pre>📘 Book Price: ₹500  +  🚚 Shipping: ₹100</pre>
+
+</body>
+</html>

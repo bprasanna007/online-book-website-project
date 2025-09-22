@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Book Catalogue</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background-color: #f4f6f9;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 30px;
+    }
+    h2 {
+      text-align: center;
+      color: #2c3e50;
+      margin-bottom: 40px;
+      font-size: 2.5em;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+    .catalogue-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+    .book-card {
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+      overflow: hidden;
+      transition: transform 0.3s ease;
+    }
+    .book-card:hover {
+      transform: translateY(-5px);
+      
+    }
+    .book-image {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+    .book-info {
+      padding: 20px;
+    }
+    .book-info b {
+      color: #34495e;
+    }
+    .price {
+      font-size: 1.2em;
+      color: #e74c3c;
+      margin-top: 10px;
+    }
+    .add-to-cart-btn {
+      background-color: #3498db;
+      color: #fff;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 1em;
+      width: 100%;
+      margin-top: 15px;
+      transition: background-color 0.3s ease;
+    }
+    .add-to-cart-btn:hover {
+      background-color: #2980b9;
+    }
+  </style>
+</head>
+<body>
+  <form action="order.html">
+    <h2><i class="fas fa-book"></i> Book Catalogue</h2>
+    <div class="catalogue-grid">
+
+      <!-- Book 1 -->
+      <div class="book-card">
+        <img src="images/web.jpeg" alt="Web Technologies" class="book-image">
+        <div class="book-info">
+          <b>Book:</b> Web Technologies <br>
+          <b>Author:</b> Uttam K. Roy <br>
+          <b>Publication:</b> Oxford University Press
+          <div class="price">₹531</div>
+          <input type="submit" value="Add to Cart" class="add-to-cart-btn">
+        </div>
+      </div>
+
+      <!-- Book 2 -->
+      <div class="book-card">
+        <img src="images/sql.jpeg" alt="PHP & MySQL" class="book-image">
+        <div class="book-info">
+          <b>Book:</b> PHP & MySQL Web Development <br>
+          <b>Author:</b> Luke Welling & Laura Thompson <br>
+          <b>Publication:</b> PEARSON
+          <div class="price">₹898</div>
+          <input type="submit" value="Add to Cart" class="add-to-cart-btn">
+        </div>
+      </div>
+
+      <!-- Book 3 -->
+      <div class="book-card">
+        <img src="images/java.jpeg" alt="Java Programming" class="book-image">
+        <div class="book-info">
+          <b>Book:</b> Java Programming <br>
+          <b>Author:</b> Herbert Schildt <br>
+          <b>Publication:</b> McGraw Hill
+          <div class="price">₹750</div>
+          <input type="submit" value="Add to Cart" class="add-to-cart-btn">
+        </div>
+      </div>
+
+      <!-- Book 4 -->
+      <div class="book-card">
+        <img src="images/db.jpeg" alt="Database Systems" class="book-image">
+        <div class="book-info">
+          <b>Book:</b> Database System Concepts <br>
+          <b>Author:</b> Silberschatz, Korth, Sudarshan <br>
+          <b>Publication:</b> McGraw Hill
+          <div class="price">₹865</div>
+          <input type="submit" value="Add to Cart" class="add-to-cart-btn">
+        </div>
+      </div>
+
+    </div>
+  </form>
+</body>
+</html>

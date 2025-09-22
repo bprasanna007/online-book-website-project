@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>MECH Book Order</title>
+  <style>
+    body {
+      background: linear-gradient(to right, #e0f7fa, #b2ebf2);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    h1 {
+      color: #006064;
+      font-size: 2.7em;
+      margin-bottom: 40px;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    form {
+      background-color: #ffffff;
+      padding: 35px 40px;
+      border-radius: 12px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+      width: 100%;
+      max-width: 520px;
+      box-sizing: border-box;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    td {
+      padding: 15px 0;
+      vertical-align: top;
+    }
+
+    b {
+      color: #333;
+      font-size: 1.05em;
+    }
+
+    select, input[type="number"] {
+      width: 100%;
+      padding: 12px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-size: 1em;
+      background-color: #f9f9f9;
+      transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    select:focus, input[type="number"]:focus {
+      border-color: #00acc1;
+      box-shadow: 0 0 6px rgba(0, 172, 193, 0.4);
+      outline: none;
+    }
+
+    input[type="submit"] {
+      background-color: #00897b;
+      color: white;
+      padding: 12px 30px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1.1em;
+      cursor: pointer;
+      margin: 25px auto 0;
+      display: block;
+      transition: background-color 0.3s ease, transform 0.2s ease;
+    }
+
+    input[type="submit"]:hover {
+      background-color: #00695c;
+      transform: translateY(-2px);
+    }
+
+    pre {
+      font-family: 'Courier New', monospace;
+      font-size: 1.1em;
+      color: #4e342e;
+      background-color: #fff3cd;
+      padding: 15px;
+      margin-top: 40px;
+      border-left: 5px solid #ffd54f;
+      border-radius: 8px;
+      text-align: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      max-width: 520px;
+    }
+
+    @media (max-width: 600px) {
+      form {
+        padding: 25px 20px;
+      }
+
+      h1 {
+        font-size: 2.2em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Mechanical Engineering Book Order</h1>
+
+  <form method="post" action="order.html">
+    <table>
+      <tr>
+        <td><b>Text Books</b></td>
+        <td>
+          <select name="book" required>
+            <option value="" selected disabled>Select the book</option>
+            <option value="Thermodynamics">Thermodynamics</option>
+            <option value="Fluid Mechanics">Fluid Mechanics</option>
+            <option value="Machine Design">Machine Design</option>
+            <option value="Engineering Mechanics">Engineering Mechanics</option>
+            <option value="Heat Transfer">Heat Transfer</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><b>Quantity</b></td>
+        <td><input type="number" name="quantity" id="q" min="1" required></td>
+      </tr>
+
+      <tr>
+        <td></td>
+        <td><input type="submit" value="Place Order"></td>
+      </tr>
+    </table>
+  </form>
+
+  <pre>📘 Book Price: ₹500  +  🚚 Shipping: ₹100</pre>
+
+</body>
+</html>

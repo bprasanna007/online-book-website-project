@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Departments</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #1a73e8, #4285f4);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      box-sizing: border-box;
+    }
+
+    .container {
+      display: flex;
+      flex-direction: column;
+      width: 80%;
+      max-width: 300px;
+      gap: 18px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #ffffff;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 14px 20px;
+      font-size: 1.25em;
+      text-align: center;
+      border-radius: 8px;
+      transition: all 0.3s ease;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+      backdrop-filter: blur(2px);
+    }
+
+    a:hover {
+      background-color: #0b4c9c;
+      transform: translateY(-3px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3);
+    }
+
+    a:active {
+      transform: translateY(1px);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <a href="cse.html" target="rightframe">CSE</a>
+    <a href="ece.html" target="rightframe">ECE</a>
+    <a href="eee.html" target="rightframe">EEE</a>
+    <a href="mech.html" target="rightframe">MECH</a>
+  </div>
+</body>
+</html>
